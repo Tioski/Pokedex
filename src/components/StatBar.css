@@ -1,0 +1,40 @@
+.stat-bar {
+  display: grid;
+  grid-template-columns: 90px 1fr 38px;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.stat-bar__nome {
+  font-family: var(--fonte-util);
+  font-size: 0.78rem;
+  color: var(--cor-texto-suave);
+}
+
+.stat-bar__trilha {
+  height: 8px;
+  border-radius: 999px;
+  background: var(--cor-borda);
+  overflow: hidden;
+}
+
+.stat-bar__preenchimento {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--cor-secundaria), var(--cor-primaria));
+  transition: width 0.6s ease;
+}
+
+.stat-bar__valor {
+  font-family: var(--fonte-util);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: right;
+  color: var(--cor-texto);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stat-bar__preenchimento {
+    transition: none;
+  }
+}

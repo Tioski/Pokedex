@@ -1,0 +1,18 @@
+.favorites-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.2rem 1.5rem 4rem;
+}
+
+.favorites-page__titulo {
+  font-family: var(--fonte-display);
+  font-size: clamp(1.5rem, 3vw, 2.1rem);
+  margin: 0 0 0.3rem;
+  color: var(--cor-texto);
+}
+
+.favorites-page__subtitulo {
+  color: var(--cor-texto-suave);
+  margin: 0 0 1.6rem;
+  font-size: 0.95rem;
+}
